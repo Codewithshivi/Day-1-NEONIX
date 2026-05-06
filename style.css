@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    color: white;
+}
+
+
+main{
+    width: 100vw;
+    height: 100vh;
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 0.2fr 1fr 0.2fr;
+
+    grid-template-areas: "header header header header"
+                          "center center center center"
+                          "footer footer footer footer"
+    ;
+
+     background-image: radial-gradient( circle farthest-corner at 6.3% 21.8%,  rgba(236,6,117,1) 0%, rgba(13,32,67,1) 90% );
+}
+
+header{
+    /* background-color: orange; */
+    grid-area: header;
+    
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#left{
+  display: flex;
+  align-items: center;
+  gap: 6rem;
+  padding-top: 1.5rem;
+  margin-left: -10rem;
+}
+
+#right button{
+    padding: 1rem 2rem;
+    margin-top: 1rem;
+    margin-left: 2rem;
+}
+nav a{
+    font-size: 1.5rem;
+    text-decoration: none;
+    text-transform: capitalize;
+    color: white;
+}
+
+#center{
+    grid-area: center;
+    display: flex;
+}
+
+button{
+    font-size: 1.3rem;
+   background: linear-gradient(rgba(255, 255, 255, 0.884), transparent);
+   color: black;
+}
+
+#text{
+    padding-left: 4rem;
+}
+h1{
+    font-size: 8rem;
+    text-transform: uppercase;
+    font-weight: 500;
+   padding-top: 5rem;
+}
+
+#btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    padding-top: 1.5rem;
+}
+
+
+button{
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    -webkit-border-radius: 2rem;
+    -moz-border-radius: 2rem;
+    -ms-border-radius: 2rem;
+    -o-border-radius: 2rem;
+    border: none;
+}
+p{
+    font-size: 1.5rem;
+}
+#section-1{
+    width: 45%;
+    height: 100%;
+}
+
+#section-2{
+    width: 55%;
+    background-image:url(https://images.unsplash.com/photo-1546877625-cb8c71916608?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-position: top;
+    background-size: cover;
+    
+}
+
+#section-2{
+    border-radius: 40%;
+    -webkit-border-radius: 40%;
+    -moz-border-radius: 40%;
+    -ms-border-radius: 40%;
+    -o-border-radius: 40%;
+}
+
+footer{
+    grid-area: footer;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+footer p{
+    font-size: 0.7rem;
+}
+
+i{
+    font-size: 0.8rem;
+    border: 0.1rem solid white;
+    border-radius: 4rem;
+    -webkit-border-radius: 4rem;
+    -moz-border-radius: 4rem;
+    -ms-border-radius: 4rem;
+    -o-border-radius: 4rem;
+    padding: 0.5rem;
+}
+#div1{
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+#div2{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.5rem;
+
+}
+
+#div3{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.5rem;
+}
+
+#div4{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1.5rem;
+}
+
+#div4 i{
+    border: none;
+    font-size: 1.3rem;
+}
+
